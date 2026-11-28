@@ -18,7 +18,7 @@ In my research, I use descriptive, experimental, quasi-experimental, and machine
 Development Economics, Poverty, Food Security, Global Health
 
 # News
-- Awarded the Prize [Statistical Science for the Society](https://www.destatis.de/DE/Ueber-uns/Aufgaben/Wissenschaftspreis/Preistraeger-Vorjahre/preistraeger-vorjahre.html#1483810) by the German Statistics Office for my dissertation.
+- Awarded the [Statistical Science for the Society](https://www.destatis.de/DE/Ueber-uns/Aufgaben/Wissenschaftspreis/Preistraeger-Vorjahre/preistraeger-vorjahre.html#1483810) Prize by the German Statistics Office for my dissertation.
 
 - Awarded the [1st Prize for Excellence in Applied Development Research](https://entwicklungsoekonomischer-ausschuss.de/foerderpreis-fuer-praxisrelevante-entwicklungsforschung-3/) by the German Economic Association and KfW Development Bank for my dissertation.
 
