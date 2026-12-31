@@ -28,6 +28,8 @@ Development Economics, Poverty, Food Security, Global Health
 
 - Nominee of the [Ludwig-Erhard-Prize](https://www.ludwig-erhard-initiative.de/fuerther-ludwig-erhard-preis/preisverleihung-2026/).
 
+- VoxDev Blog: [When vocational training applicants fare better in business training programmes](https://www.voxdev.org/topic/labour-markets/when-vocational-training-applicants-fare-better-business-training-programmes), *31.07.2026*.
+
 # Publications
 
 - **Stehl J**, Vonderschmidt A, Vollmer S, Alexander P, Jaacks LM (2025). [Gap between national food production and food-based dietary guidance highlights lack of national self-sufficiency](https://www.nature.com/articles/s43016-025-01173-4). ***Nature Food*** 6, 571–576 (2025).
